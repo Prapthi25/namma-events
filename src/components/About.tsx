@@ -53,7 +53,7 @@ export function About() {
             <div className="gold-rule mt-5 h-px w-24" />
             <p className="mt-6 text-base leading-relaxed text-cream/70">
               Namma Events is a full-service event management company based in
-              Hunsur, Karnataka, dedicated to creating unforgettable
+              Hunsur, Mysore, Karnataka, dedicated to creating unforgettable
               celebrations. From the first idea to the final farewell, we plan,
               decorate and coordinate every detail so you can simply be present
               and enjoy the moment.

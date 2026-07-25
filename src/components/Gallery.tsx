@@ -6,7 +6,7 @@ import { X } from "lucide-react";
 import { GALLERY } from "@/data/content";
 import { SectionHeading } from "./SectionHeading";
 
-const FILTERS = ["All", "Wedding", "Birthday", "Corporate"];
+const FILTERS = ["All", "Wedding", "Birthday", "Anniversary", "Baby Shower"];
 
 export function Gallery() {
   const [active, setActive] = useState("All");
@@ -44,26 +44,26 @@ export function Gallery() {
 
         <motion.div
           layout
-          className="columns-2 gap-4 sm:columns-3 lg:columns-4 [&>*]:mb-4"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 sm:gap-6"
         >
           <AnimatePresence>
             {filtered.map((item, i) => (
               <motion.button
-                key={item.src}
+                key={`${item.src}-${i}`}
                 layout
                 initial={{ opacity: 0, scale: 0.9 }}
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.9 }}
                 transition={{ duration: 0.4, delay: (i % 4) * 0.05 }}
                 onClick={() => setLightbox(item.src)}
-                className="group relative block w-full overflow-hidden rounded-xl border border-ink-border"
+                className="group relative block aspect-[4/3] w-full overflow-hidden rounded-xl border border-ink-border bg-ink-card"
               >
                 <img
                   src={item.src}
                   alt={`${item.category} event`}
-                  className="w-full transition-transform duration-700 group-hover:scale-110"
+                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />
-                <div className="absolute inset-0 flex items-end bg-gradient-to-t from-ink/80 to-transparent p-4 opacity-0 transition-opacity group-hover:opacity-100">
+                <div className="absolute inset-0 flex items-end bg-gradient-to-t from-ink/80 via-transparent to-transparent p-4 opacity-0 transition-opacity group-hover:opacity-100">
                   <span className="text-sm font-medium text-gold">
                     {item.category}
                   </span>

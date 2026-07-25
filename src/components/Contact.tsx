@@ -9,7 +9,7 @@ import { SectionHeading } from "./SectionHeading";
 type FormState = {
   name: string;
   phone: string;
-  eventType: string;
+  eventName: string;
   date: string;
   location: string;
   budget: string;
@@ -19,7 +19,7 @@ type FormState = {
 const EMPTY: FormState = {
   name: "",
   phone: "",
-  eventType: "",
+  eventName: "",
   date: "",
   location: "",
   budget: "",
@@ -35,8 +35,8 @@ export function Contact() {
     setForm((f) => ({ ...f, [key]: value }));
 
   const handleSubmit = () => {
-    if (!form.name.trim() || !form.phone.trim() || !form.eventType) {
-      setError("Please add your name, phone number and event type.");
+    if (!form.name.trim() || !form.phone.trim() || !form.eventName.trim()) {
+      setError("Please add your name, phone number and event name.");
       return;
     }
     setError("");
@@ -44,7 +44,7 @@ export function Contact() {
     const text = [
       `New enquiry from ${form.name}`,
       `Phone: ${form.phone}`,
-      `Event: ${form.eventType}`,
+      `Event: ${form.eventName}`,
       form.date && `Date: ${form.date}`,
       form.location && `Location: ${form.location}`,
       form.budget && `Budget: ${form.budget}`,
@@ -98,18 +98,12 @@ export function Contact() {
                 value={form.phone}
                 onChange={(e) => update("phone", e.target.value)}
               />
-              <select
-                className={`${field} ${form.eventType ? "" : "text-cream/40"}`}
-                value={form.eventType}
-                onChange={(e) => update("eventType", e.target.value)}
-              >
-                <option value="">Event Type *</option>
-                {EVENT_TYPES.map((t) => (
-                  <option key={t} value={t} className="text-ink">
-                    {t}
-                  </option>
-                ))}
-              </select>
+              <input
+                className={field}
+                placeholder="Event Name *"
+                value={form.eventName}
+                onChange={(e) => update("eventName", e.target.value)}
+              />
               <input
                 type="date"
                 className={`${field} text-cream/70`}
@@ -176,14 +170,18 @@ export function Contact() {
           >
             <div className="space-y-4">
               <a
-                href={`tel:${CONTACT.phones[0].replace(/\s/g, "")}`}
+                href={`https://wa.me/91${CONTACT.phones[0].replace(/\D/g, "")}`}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="block rounded-2xl border border-ink-border bg-ink-card p-5 transition-colors hover:border-gold/50"
               >
                 <p className="text-xs uppercase tracking-wider text-gold">
                   Call / WhatsApp
                 </p>
                 <p className="mt-1 text-cream">{CONTACT.phones[0]}</p>
-                <p className="text-cream/70">{CONTACT.phones[1]}</p>
+                {CONTACT.phones[1] && (
+                  <p className="text-cream/70">{CONTACT.phones[1]}</p>
+                )}
               </a>
               <a
                 href={`mailto:${CONTACT.email}`}

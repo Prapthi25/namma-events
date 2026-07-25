@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, CalendarHeart } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
 
 const LINKS = [
   { label: "Home", href: "/" },
@@ -41,12 +42,13 @@ export function Navbar() {
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 sm:px-8">
         <Link href="/" className="flex items-center gap-2.5">
-          <span className="flex h-10 w-10 items-center justify-center rounded-full border border-gold/50 bg-gold-gradient">
-            <CalendarHeart className="h-5 w-5 text-ink" />
-          </span>
-          <span className="font-display text-2xl font-semibold leading-none text-cream">
-            Namma <span className="text-gold-gradient">Events</span>
-          </span>
+          <Image 
+            src="https://res.cloudinary.com/dk05wqwo1/image/upload/v1784947368/WhatsApp_Image_2026-07-25_at_8.05.43_AM_pwf34q.jpg" 
+            alt="Namma Events Logo" 
+            width={150} 
+            height={50} 
+            className="h-12 w-auto rounded object-contain"
+          />
         </Link>
 
         <ul className="hidden items-center gap-9 md:flex">

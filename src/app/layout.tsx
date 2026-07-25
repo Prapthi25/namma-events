@@ -19,9 +19,9 @@ const jost = Jost({
 export const metadata: Metadata = {
   title: "Namma Events | We Plan · We Manage · You Celebrate",
   description:
-    "Namma Events is a premium luxury event management company in Hunsur, Karnataka. Weddings, birthdays, corporate events, photography, decor and complete event coordination.",
+    "Namma Events is a premium luxury event management company in Mysore, Karnataka. Weddings, birthdays, corporate events, photography, decor and complete event coordination.",
   keywords: [
-    "event management Hunsur",
+    "event management Mysore",
     "wedding planner Karnataka",
     "Namma Events",
     "corporate events Mysore",
@@ -34,6 +34,10 @@ export const metadata: Metadata = {
       "Premium luxury event management — weddings, celebrations and corporate events across Karnataka.",
     type: "website",
     locale: "en_IN",
+  },
+  icons: {
+    icon: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784947368/WhatsApp_Image_2026-07-25_at_8.05.43_AM_pwf34q.jpg",
+    apple: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784947368/WhatsApp_Image_2026-07-25_at_8.05.43_AM_pwf34q.jpg",
   },
   robots: { index: true, follow: true },
 };

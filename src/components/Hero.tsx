@@ -1,24 +1,38 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { useState, useEffect } from "react";
+import { motion, AnimatePresence } from "framer-motion";
 import { Phone, MessageCircle } from "lucide-react";
-import { CONTACT } from "@/data/content";
-
-const HERO_IMG =
-  "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1920&q=80";
+import { CONTACT, HERO_IMAGES } from "@/data/content";
 
 export function Hero() {
+  const [index, setIndex] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setIndex((prev) => (prev + 1) % HERO_IMAGES.length);
+    }, 5000);
+    return () => clearInterval(interval);
+  }, []);
+
   return (
     <section
       id="home"
       className="relative flex min-h-screen items-center overflow-hidden"
     >
-      {/* Background — warm gold ballroom */}
-      <div className="absolute inset-0">
-        <div
-          className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: `url(${HERO_IMG})` }}
-        />
+      {/* Background — warm gold ballroom slideshow */}
+      <div className="absolute inset-0 select-none pointer-events-none">
+        <AnimatePresence initial={false}>
+          <motion.div
+            key={index}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 1.5 }}
+            className="absolute inset-0 bg-cover bg-center"
+            style={{ backgroundImage: `url(${HERO_IMAGES[index]})` }}
+          />
+        </AnimatePresence>
         {/* Warm gold + black overlay to match live site */}
         <div className="absolute inset-0 bg-gradient-to-b from-ink/80 via-ink/55 to-ink" />
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_40%,rgba(212,175,55,0.22),transparent_60%)]" />
@@ -50,7 +64,7 @@ export function Hero() {
             transition={{ duration: 0.7 }}
             className="mb-5 text-sm font-medium uppercase tracking-[0.45em] text-gold"
           >
-            Premium Event Management · Hunsur
+            Premium Event Management
           </motion.p>
 
           <motion.h1
@@ -59,9 +73,7 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 0.1 }}
             className="font-display text-6xl font-bold leading-[0.95] text-cream sm:text-7xl lg:text-8xl"
           >
-            Namma
-            <br />
-            <span className="shimmer-text">Events</span>
+            Namma <span className="shimmer-text">Events</span>
           </motion.h1>
 
           <motion.div

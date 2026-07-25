@@ -3,6 +3,7 @@
 import { Instagram, Youtube, Phone, Mail, MapPin, CalendarHeart } from "lucide-react";
 import { CONTACT } from "@/data/content";
 import Link from "next/link";
+import Image from "next/image";
 
 const QUICK = [
   { label: "Home", href: "/" },
@@ -27,12 +28,13 @@ export function Footer() {
         <div className="grid gap-10 pb-12 md:grid-cols-4">
           <div>
             <div className="flex items-center gap-2.5">
-              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-gold-gradient">
-                <CalendarHeart className="h-5 w-5 text-ink" />
-              </span>
-              <span className="font-display text-2xl font-semibold text-cream">
-                Namma <span className="text-gold-gradient">Events</span>
-              </span>
+              <Image 
+                src="https://res.cloudinary.com/dk05wqwo1/image/upload/v1784947368/WhatsApp_Image_2026-07-25_at_8.05.43_AM_pwf34q.jpg" 
+                alt="Namma Events Logo" 
+                width={150} 
+                height={50} 
+                className="h-12 w-auto rounded object-contain"
+              />
             </div>
             <p className="mt-4 text-sm leading-relaxed text-cream/55">
               A full-service event management company dedicated to creating
@@ -103,8 +105,12 @@ export function Footer() {
                 <Phone className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
                 <span>
                   {CONTACT.phones[0]}
-                  <br />
-                  {CONTACT.phones[1]}
+                  {CONTACT.phones[1] && (
+                    <>
+                      <br />
+                      {CONTACT.phones[1]}
+                    </>
+                  )}
                 </span>
               </li>
               <li className="flex items-start gap-2.5">

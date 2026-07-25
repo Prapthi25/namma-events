@@ -29,17 +29,17 @@ export const SERVICES: Service[] = [
     title: "Wedding Events",
     description:
       "Engagement, Haldi, Mehendi, Sangeet & Reception — every ritual staged with grandeur.",
-    items: ["Engagement", "Haldi", "Mehendi", "Sangeet", "Reception"],
+    items: ["Engagement", "Haldi", "Mehendi", "Sangeet", "Reception", "Mandap", "Catering"],
     icon: Heart,
     image:
-      "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80",
+      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901199/wedding-stage-decoration-background-inside-the-building-with-elegant-and-beautiful-flower-decorations-free-photo_1_ypajcw.jpg",
     category: "Wedding",
   },
   {
     title: "Photography & Videography",
     description:
       "Cinematic films and timeless photographs that hold the day exactly as it felt.",
-    items: ["Wedding Photography", "Cinematic Films", "Event Coverage"],
+    items: ["Wedding Photography", "Cinema Photography", "Maternity Shoot", "Baby Shoot", "Event Coverage"],
     icon: Camera,
     image:
       "https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=900&q=80",
@@ -52,44 +52,44 @@ export const SERVICES: Service[] = [
     items: ["Theme Decor", "Balloon Decor", "Flower Decor", "Custom Decor"],
     icon: Cake,
     image:
-      "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=900&q=80",
+      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784903936/IMG-20260528-WA0036_iwfnah.jpg",
     category: "Celebration",
   },
   {
     title: "Anniversary Events",
     description:
       "Intimate, elegant settings that honour the years and the people in them.",
-    items: ["Couple Decor", "Candle Setup", "Surprise Planning"],
+    items: ["Candle Setup", "Surprise Planning", "Balloon Decor", "Flower Decor", "Traditional Decor", "Surprise Decor"],
     icon: Gem,
     image:
-      "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=80",
+      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784903205/IMG-20260607-WA0360_fpcbpx.jpg",
     category: "Celebration",
   },
   {
     title: "Baby Shower",
     description:
       "Soft, joyful celebrations welcoming new beginnings with warmth and style.",
-    items: ["Theme Setup", "Balloon Arch", "Photo Corner"],
+    items: ["Flower Decor", "Balloon Arch"],
     icon: Baby,
     image:
-      "https://images.unsplash.com/photo-1492725764893-90b379c2b6e7?auto=format&fit=crop&w=900&q=80",
+      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901409/IMG-20260606-WA0234_1_m8ppem.jpg",
     category: "Celebration",
   },
   {
     title: "Naming Ceremony",
     description:
       "Traditional naming functions arranged with care for every custom and detail.",
-    items: ["Cradle Decor", "Mandap Setup", "Ritual Coordination"],
+    items: ["Cradle Decor", "Flower Decor", "Balloon Decor", "Traditional Decor", "Name Reveal"],
     icon: Sparkles,
     image:
-      "https://images.unsplash.com/photo-1607344645866-009c320b63e0?auto=format&fit=crop&w=900&q=80",
+      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901330/IMG-20260606-WA0220_xqqulv.jpg",
     category: "Celebration",
   },
   {
     title: "Reunion Events",
     description:
       "Gatherings that bring people back together — planned end to end.",
-    items: ["Venue Setup", "Catering", "Entertainment"],
+    items: ["Venue Setup", "Catering", "Entertainment", "Custom Packages"],
     icon: Users,
     image:
       "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80",
@@ -99,7 +99,7 @@ export const SERVICES: Service[] = [
     title: "Half Saree Ceremony",
     description:
       "A graceful coming-of-age celebration staged with traditional elegance.",
-    items: ["Stage Decor", "Floral Setup", "Photography"],
+    items: ["Floral Setup", "Traditional Decor"],
     icon: Crown,
     image:
       "https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=900&q=80",
@@ -109,10 +109,10 @@ export const SERVICES: Service[] = [
     title: "House Warming",
     description:
       "Auspicious housewarming setups blending tradition with refined decor.",
-    items: ["Entrance Decor", "Pooja Setup", "Catering"],
+    items: ["Entrance Decor", "Pooja Setup", "Catering", "Choultry / Venue", "Lighting"],
     icon: Home,
     image:
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901487/IMG-20260607-WA0366_kzigpa.jpg",
     category: "Celebration",
   },
   {
@@ -149,12 +149,21 @@ export const SERVICES: Service[] = [
     title: "Corporate Events",
     description:
       "Conferences, seminars, product launches and award functions, run flawlessly.",
-    items: ["Conference", "Seminar", "Product Launch", "Award Function"],
+    items: ["Conference", "Seminar", "Product Launch", "Award Function", "School & College Events"],
     icon: Briefcase,
     image:
       "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=900&q=80",
     category: "Corporate",
   },
+];
+
+export const HERO_IMAGES = [
+  "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901199/wedding-stage-decoration-background-inside-the-building-with-elegant-and-beautiful-flower-decorations-free-photo_1_ypajcw.jpg",
+  "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901797/IMG-20260607-WA0205_ab0glq.jpg",
+  "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901652/IMG-20260522-WA0089_bjjve9.jpg",
+  "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901487/IMG-20260607-WA0366_kzigpa.jpg",
+  "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901409/IMG-20260606-WA0234_1_m8ppem.jpg",
+"https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901409/IMG-20260606-WA0234_1_m8ppem.jpg"
 ];
 
 export const STATS = [
@@ -208,7 +217,6 @@ export const PACKAGES = [
       "Complete Event Management",
       "Premium Decor",
       "Photography & Videography",
-      "VIP Services",
     ],
   },
 ];
@@ -242,45 +250,66 @@ export const TESTIMONIALS = [
 
 export const GALLERY = [
   {
-    src: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80",
-    category: "Wedding",
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784903205/IMG-20260607-WA0360_fpcbpx.jpg",
+    category: "Anniversary",
   },
   {
-    src: "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=800&q=80",
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784903204/IMG-20260607-WA0358_kg6xhz.jpg",
+    category: "Anniversary",
+  },
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784903203/IMG-20260607-WA0363_1_l3i2qm.jpg",
+    category: "Anniversary",
+  },
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784903202/IMG-20260607-WA0357_xrmk75.jpg",
+    category: "Anniversary",
+  },
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901608/IMG-20260607-WA0364_w2wq3k.jpg",
+    category: "Anniversary",
+  },
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784903936/IMG-20260528-WA0036_iwfnah.jpg",
     category: "Birthday",
   },
   {
-    src: "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=80",
-    category: "Corporate",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=80",
-    category: "Wedding",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1492725764893-90b379c2b6e7?auto=format&fit=crop&w=800&q=80",
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784903964/IMG-20260607-WA0145_lwxal3.jpg",
     category: "Birthday",
   },
   {
-    src: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=80",
-    category: "Corporate",
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784903965/IMG-20260607-WA0173_1_segjqd.jpg",
+    category: "Birthday",
   },
   {
-    src: "https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=800&q=80",
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901797/IMG-20260607-WA0205_ab0glq.jpg",
+    category: "Birthday",
+  },
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901652/IMG-20260522-WA0089_bjjve9.jpg",
+    category: "Baby Shower",
+  },
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901199/wedding-stage-decoration-background-inside-the-building-with-elegant-and-beautiful-flower-decorations-free-photo_1_ypajcw.jpg",
     category: "Wedding",
   },
   {
-    src: "https://images.unsplash.com/photo-1478146896981-b80fe463b330?auto=format&fit=crop&w=800&q=80",
-    category: "Birthday",
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901450/IMG-20260607-WA0057_c7ybei.jpg",
+    category: "Wedding",
+  },
+
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901409/IMG-20260606-WA0234_1_m8ppem.jpg",
+    category: "Baby Shower",
   },
 ];
 
 export const CONTACT = {
-  phones: ["90193 77170", "+91 96864 71248"],
+  phones: ["96864 71248"],
   email: "nammaeventsn@gmail.com",
   instagram: "https://www.instagram.com/namma_events___",
   youtube: "https://youtube.com/@namma_events",
-  address: "Old BM Road, Union Bank Near, Hunsur - 571105",
+  address: "Old BM Road, Union Bank Near, Mysore - 571105",
   website: "www.nammaevents.com",
 };
 
