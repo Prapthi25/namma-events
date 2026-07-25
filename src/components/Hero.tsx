@@ -71,7 +71,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 26 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.1 }}
-            className="font-display text-6xl font-bold leading-[0.95] text-cream sm:text-7xl lg:text-8xl"
+            className="font-display text-[12vw] sm:text-7xl lg:text-8xl font-bold leading-[0.95] text-cream whitespace-nowrap"
           >
             Namma <span className="shimmer-text">Events</span>
           </motion.h1>
