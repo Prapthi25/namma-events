@@ -130,7 +130,7 @@ export function Footer() {
             © {new Date().getFullYear()} Namma Events. All Rights Reserved.
           </p>
           <p className="mt-1 text-xs uppercase tracking-[0.3em] text-gold/60">
-            We Plan · We Manage · You Celebrate
+             We Make  Your   Memories Book
           </p>
         </div>
       </div>

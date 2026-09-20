@@ -32,7 +32,7 @@ export const SERVICES: Service[] = [
     items: ["Engagement", "Haldi", "Mehendi", "Sangeet", "Reception", "Mandap", "Catering"],
     icon: Heart,
     image:
-      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901199/wedding-stage-decoration-background-inside-the-building-with-elegant-and-beautiful-flower-decorations-free-photo_1_ypajcw.jpg",
+      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789664718/8_dczto7.jpg",
     category: "Wedding",
   },
   {
@@ -42,7 +42,7 @@ export const SERVICES: Service[] = [
     items: ["Wedding Photography", "Cinema Photography", "Maternity Shoot", "Baby Shoot", "Event Coverage"],
     icon: Camera,
     image:
-      "https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=900&q=80",
+      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789664720/15_tcnz24.jpg",
     category: "Wedding",
   },
   {
@@ -52,7 +52,7 @@ export const SERVICES: Service[] = [
     items: ["Theme Decor", "Balloon Decor", "Flower Decor", "Custom Decor"],
     icon: Cake,
     image:
-      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784903936/IMG-20260528-WA0036_iwfnah.jpg",
+      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789664368/6_hrgxkh.jpg",
     category: "Celebration",
   },
   {
@@ -62,17 +62,17 @@ export const SERVICES: Service[] = [
     items: ["Candle Setup", "Surprise Planning", "Balloon Decor", "Flower Decor", "Traditional Decor", "Surprise Decor"],
     icon: Gem,
     image:
-      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784903205/IMG-20260607-WA0360_fpcbpx.jpg",
+      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789664717/9_ovvip3.jpg",
     category: "Celebration",
   },
   {
     title: "Baby Shower",
     description:
       "Soft, joyful celebrations welcoming new beginnings with warmth and style.",
-    items: ["Flower Decor", "Balloon Arch"],
+    items: ["Flower Decor", "Customise Decor"],
     icon: Baby,
     image:
-      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901409/IMG-20260606-WA0234_1_m8ppem.jpg",
+      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789664718/7_g3wd2f.jpg",
     category: "Celebration",
   },
   {
@@ -82,7 +82,7 @@ export const SERVICES: Service[] = [
     items: ["Cradle Decor", "Flower Decor", "Balloon Decor", "Traditional Decor", "Name Reveal"],
     icon: Sparkles,
     image:
-      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901330/IMG-20260606-WA0220_xqqulv.jpg",
+      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789664718/10_xf1hvv.jpg",
     category: "Celebration",
   },
   {
@@ -92,7 +92,7 @@ export const SERVICES: Service[] = [
     items: ["Venue Setup", "Catering", "Entertainment", "Custom Packages"],
     icon: Users,
     image:
-      "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80",
+      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789664719/13_wmmxti.jpg",
     category: "Celebration",
   },
   {
@@ -102,7 +102,7 @@ export const SERVICES: Service[] = [
     items: ["Floral Setup", "Traditional Decor"],
     icon: Crown,
     image:
-      "https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=900&q=80",
+      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789664719/11_hd9nx5.jpg",
     category: "Celebration",
   },
   {
@@ -112,7 +112,7 @@ export const SERVICES: Service[] = [
     items: ["Entrance Decor", "Pooja Setup", "Catering", "Choultry / Venue", "Lighting"],
     icon: Home,
     image:
-      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901487/IMG-20260607-WA0366_kzigpa.jpg",
+      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789831361/house_warming_dmk4vz.jpg",
     category: "Celebration",
   },
   {
@@ -132,7 +132,7 @@ export const SERVICES: Service[] = [
     items: ["Engagement Trays", "Gift Decor", "Ritual Plates"],
     icon: UtensilsCrossed,
     image:
-      "https://images.unsplash.com/photo-1478146896981-b80fe463b330?auto=format&fit=crop&w=900&q=80",
+      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789664719/12_b052r4.jpg",
     category: "Decor",
   },
   {
@@ -152,18 +152,17 @@ export const SERVICES: Service[] = [
     items: ["Conference", "Seminar", "Product Launch", "Award Function", "School & College Events"],
     icon: Briefcase,
     image:
-      "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=900&q=80",
+      "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789664721/14_vqdenm.jpg",
     category: "Corporate",
   },
 ];
 
 export const HERO_IMAGES = [
-  "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901199/wedding-stage-decoration-background-inside-the-building-with-elegant-and-beautiful-flower-decorations-free-photo_1_ypajcw.jpg",
-  "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901797/IMG-20260607-WA0205_ab0glq.jpg",
-  "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901652/IMG-20260522-WA0089_bjjve9.jpg",
-  "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901487/IMG-20260607-WA0366_kzigpa.jpg",
-  "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901409/IMG-20260606-WA0234_1_m8ppem.jpg",
-"https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901409/IMG-20260606-WA0234_1_m8ppem.jpg"
+  "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789653858/5_rsrxom.jpg",
+  "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789653306/3_ngkdtp.jpg",
+  "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789652674/2_kbcpqr.jpg",
+  "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789653308/4_jou7cd.jpg",
+  "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789664718/8_dczto7.jpg",
 ];
 
 export const STATS = [
@@ -248,59 +247,176 @@ export const TESTIMONIALS = [
   },
 ];
 
-export const GALLERY = [
+export type GalleryItem = {
+  src: string;
+  category: "Wedding" | "Birthday" | "Anniversary" | "Baby Shower" | "Naming Ceremony" | "House Warming" | "Corporate" | "Decor";
+  title: string;
+  aspect?: "portrait" | "landscape" | "square";
+};
+
+export const GALLERY: GalleryItem[] = [
   {
-    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784903205/IMG-20260607-WA0360_fpcbpx.jpg",
-    category: "Anniversary",
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789664718/8_dczto7.jpg",
+    category: "Wedding",
+    title: "Grand Royal Wedding Mandap & Floral Decor",
+    aspect: "landscape",
   },
   {
-    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784903204/IMG-20260607-WA0358_kg6xhz.jpg",
-    category: "Anniversary",
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789884385/gallery3_fsdqut.jpg",
+    category: "Wedding",
+    title: "Grand Royal Wedding Mandap & Floral Decor",
+    aspect: "landscape",
   },
   {
-    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784903203/IMG-20260607-WA0363_1_l3i2qm.jpg",
-    category: "Anniversary",
-  },
-  {
-    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784903202/IMG-20260607-WA0357_xrmk75.jpg",
-    category: "Anniversary",
-  },
-  {
-    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901608/IMG-20260607-WA0364_w2wq3k.jpg",
-    category: "Anniversary",
-  },
-  {
-    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784903936/IMG-20260528-WA0036_iwfnah.jpg",
-    category: "Birthday",
-  },
-  {
-    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784903964/IMG-20260607-WA0145_lwxal3.jpg",
-    category: "Birthday",
-  },
-  {
-    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784903965/IMG-20260607-WA0173_1_segjqd.jpg",
-    category: "Birthday",
-  },
-  {
-    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901797/IMG-20260607-WA0205_ab0glq.jpg",
-    category: "Birthday",
-  },
-  {
-    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901652/IMG-20260522-WA0089_bjjve9.jpg",
-    category: "Baby Shower",
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789884388/gallery_kd5vga.jpg",
+    category: "Wedding",
+    title: "Grand Royal Wedding Mandap & Floral Decor",
+    aspect: "landscape",
   },
   {
     src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901199/wedding-stage-decoration-background-inside-the-building-with-elegant-and-beautiful-flower-decorations-free-photo_1_ypajcw.jpg",
     category: "Wedding",
+    title: "Elegantly Staged Flower Mandap Backdrop",
+    aspect: "landscape",
   },
   {
     src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901450/IMG-20260607-WA0057_c7ybei.jpg",
     category: "Wedding",
+    title: "Traditional South Indian Wedding Mandap",
+    aspect: "portrait",
   },
-
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789664720/15_tcnz24.jpg",
+    category: "Wedding",
+    title: "Cinematic Wedding Photography & Stage Lighting",
+    aspect: "landscape",
+  },
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784903936/IMG-20260528-WA0036_iwfnah.jpg",
+    category: "Birthday",
+    title: "Theme Birthday Balloon & Floral Arch",
+    aspect: "portrait",
+  },
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784903965/IMG-20260607-WA0173_1_segjqd.jpg",
+    category: "Birthday",
+    title: "Royal Grand Birthday Celebration Backdrop",
+    aspect: "landscape",
+  },
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901797/IMG-20260607-WA0205_ab0glq.jpg",
+    category: "Birthday",
+    title: "Vibrant Customized Balloon & Light Stage",
+    aspect: "portrait",
+  },
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789664368/6_hrgxkh.jpg",
+    category: "Birthday",
+    title: "Luxury Birthday Party Decor & Lighting",
+    aspect: "landscape",
+  },
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784903204/IMG-20260607-WA0358_kg6xhz.jpg",
+    category: "Anniversary",
+    title: "Intimate Anniversary Candlelight Setup",
+    aspect: "portrait",
+  },
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784903203/IMG-20260607-WA0363_1_l3i2qm.jpg",
+    category: "Anniversary",
+    title: "Romantic Golden Anniversary Flower Decor",
+    aspect: "landscape",
+  },
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901608/IMG-20260607-WA0364_w2wq3k.jpg",
+    category: "Anniversary",
+    title: "Surprise Anniversary Celebration Stage",
+    aspect: "portrait",
+  },
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789664717/9_ovvip3.jpg",
+    category: "Anniversary",
+    title: "Elegant Floral Ring Backdrop for Couples",
+    aspect: "landscape",
+  },
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901652/IMG-20260522-WA0089_bjjve9.jpg",
+    category: "Baby Shower",
+    title: "Pastel Blossom Baby Shower Setup",
+    aspect: "portrait",
+  },
   {
     src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1784901409/IMG-20260606-WA0234_1_m8ppem.jpg",
     category: "Baby Shower",
+    title: "Traditional Seemantham & Baby Shower Decor",
+    aspect: "landscape",
+  },
+  
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789664718/7_g3wd2f.jpg",
+    category: "Baby Shower",
+    title: "Floral & Balloon Soft Pastel Cradle Staging",
+    aspect: "landscape",
+  },
+   {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789884389/gallery5_lr2r2y.jpg",
+    category: "Baby Shower",
+    title: "Floral & Balloon Soft Pastel Cradle Staging",
+    aspect: "landscape",
+  },
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789664718/10_xf1hvv.jpg",
+    category: "Naming Ceremony",
+    title: "Traditional Cradle & Name Reveal Ceremony",
+    aspect: "portrait",
+  },
+    {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789885891/gallery4_suzwer.jpg",
+    category: "Naming Ceremony",
+    title: "Traditional Cradle & Name Reveal Ceremony",
+    aspect: "portrait",
+  },
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789831361/house_warming_dmk4vz.jpg",
+    category: "House Warming",
+    title: "Auspicious Gruhapravesham House Warming Entrance",
+    aspect: "landscape",
+  },
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789664719/11_hd9nx5.jpg",
+    category: "Naming Ceremony",
+    title: "Graceful Traditional Half Saree Ceremony Mandap",
+    aspect: "portrait",
+  },
+   {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789884440/gallery7_x0o70t.jpg",
+    category: "Naming Ceremony",
+    title: "Graceful Traditional Half Saree Ceremony Mandap",
+    aspect: "portrait",
+  },
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789664719/12_b052r4.jpg",
+    category: "Decor",
+    title: "Exquisite Engagement & Ritual Plate Decoration",
+    aspect: "square",
+  },
+    {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789884463/gallery_2_mcksaz.jpg",
+    category: "Decor",
+    title: "Exquisite Engagement & Ritual Plate Decoration",
+    aspect: "square",
+  },
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789664721/14_vqdenm.jpg",
+    category: "Corporate",
+    title: "Corporate Gala Award Function Stage & AV Setup",
+    aspect: "landscape",
+  },
+  {
+    src: "https://res.cloudinary.com/dk05wqwo1/image/upload/v1789664719/13_wmmxti.jpg",
+    category: "Wedding",
+    title: "Grand Banquet Gathering & Reception Dining Setup",
+    aspect: "landscape",
   },
 ];
 
@@ -309,7 +425,7 @@ export const CONTACT = {
   email: "nammaeventsn@gmail.com",
   instagram: "https://www.instagram.com/namma_events___",
   youtube: "https://youtube.com/@namma_events",
-  address: "Old BM Road, Union Bank Near, Mysore - 571105",
+  address: "Old BM Road, Union Bank Near, Hunsur Mysore - 571105",
   website: "www.nammaevents.com",
 };
 
